@@ -1,6 +1,6 @@
 # Funkcionális követelmények
 
-A funkcionális követelmények azt határozzák meg, hogy a GeoPhoto alkalmazás milyen funkciókat biztosít a felhasználó számára.
+A funkcionális követelmények azt határozzák meg, hogy a MomentsMap alkalmazás milyen funkciókat biztosít a felhasználó számára.
 
 A követelmények prioritása:
 
