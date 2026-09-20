@@ -1,10 +1,3 @@
-# Felhasználói történetek
-
-A felhasználói történetek a **MomentsMap** alkalmazás funkcionális követelményeit a felhasználó nézőpontjából írják le. Minden történet `AS A – I WANT TO – GIVEN – WHEN – THEN` formátumban tartalmazza a kívánt viselkedést és az elfogadási feltételeket.
-
-A történetek elsődleges szereplője a **Felhasználó**. A funkciók közül a kötelező MVP-funkciók elsődlegesek; a klaszterezés és a poligonalapú keresés magas prioritású, második ütemű funkció.
-
----
 
 ## Fotók hozzáadása
 
