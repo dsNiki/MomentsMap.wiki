@@ -1,6 +1,6 @@
 # Nem funkcionális követelmények
 
-A nem funkcionális követelmények a GeoPhoto alkalmazás minőségi jellemzőit, technológiai korlátait, használhatóságát, adatkezelését és karbantarthatóságát határozzák meg.
+A nem funkcionális követelmények a MomentsMap alkalmazás minőségi jellemzőit, technológiai korlátait, használhatóságát, adatkezelését és karbantarthatóságát határozzák meg.
 
 ## Platform és kompatibilitás
 
