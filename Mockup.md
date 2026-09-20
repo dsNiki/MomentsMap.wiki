@@ -70,6 +70,14 @@ Ha a fénykép nem tartalmaz helyadatot, a felhasználó később manuálisan is
 
 <img width="387" height="702" alt="new_photo" src="https://github.com/user-attachments/assets/5c85e234-c156-4da5-94b4-f0493f39dd6c" />
 
+## Fénykép adatainak hozzáadása és szerkesztése
+
+A fénykép kiválasztása vagy elkészítése után az alkalmazás egy szerkesztőfelületet jelenít meg. Ezen a felhasználó ellenőrizheti az automatikusan kiolvasott metaadatokat, valamint megadhatja vagy módosíthatja a fénykép leíró és térbeli adatait.
+
+A felület célja, hogy a fényképből kereshető, térképen megjeleníthető fotóobjektum jöjjön létre. A mentés után a fénykép URI-ja és az összes kapcsolódó metaadata a helyi adatbázisban tárolódik.
+
+<img width="382" height="702" alt="AddPhotoPage" src="https://github.com/user-attachments/assets/f786da38-2cc6-42ab-ad44-ac5f63d30cc0" />
+
 ## Fénykép részletes adatlapja
 
 A részletes adatlap egy kiválasztott fénykép vizuális és térbeli metaadatait jeleníti meg. A képernyőn látható a fénykép előnézete, címe, készítési ideje, technikai adatai, GPS-koordinátái, leírása és címkéi.
