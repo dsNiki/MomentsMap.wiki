@@ -1,6 +1,6 @@
 # Felületterv
 
-A MomentsMap alkalmazás felületterve Penpot segítségével készült. A mockup az Androidos mobilalkalmazás fő funkcióinak tervezett felületeit mutatja be.
+A MomentsMap alkalmazás felületterve Penpot segítségével készült. ([penpot projekt](https://design.penpot.app/#/view?file-id=d8ac01df-6646-81d2-8008-a9931d4e3c5f&page-id=d8ac01df-6646-81d2-8008-a9931d4e3c60&section=interactions&index=0&share-id=af51299e-1414-4980-9e03-3eedef2ebd17)) A mockup az Androidos mobilalkalmazás fő funkcióinak tervezett felületeit mutatja be.
 
 Az alkalmazás célja, hogy a felhasználó geotagelt fényképeket készíthessen vagy tölthessen fel, azokat címkékkel és kategóriákkal rendszerezhesse, majd térképen, listában, valamint tematikus és térbeli szűrők segítségével böngészhesse.
 
