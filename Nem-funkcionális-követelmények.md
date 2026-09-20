@@ -26,12 +26,10 @@ A nem funkcionális követelmények a GeoPhoto alkalmazás minőségi jellemzői
 
 | Azonosító | Követelmény | Prioritás |
 |---|---|---|
-| NFK-11 | Az alkalmazás normál mennyiségű, legfeljebb 500 mentett fényképet tartalmazó demóadatbázis mellett a fő nézeteket és listákat legfeljebb 2 másodpercen belül jelenítse meg átlagos Android készüléken. | Kötelező |
-| NFK-12 | A címke-, kategória-, dátum- és sugár alapú keresés legfeljebb 2 másodpercen belül adjon találati eredményt legfeljebb 500 fénykép esetén. | Kötelező |
+| NFK-11 | Az alkalmazás normál mennyiségű, legfeljebb 100 mentett fényképet tartalmazó demóadatbázis mellett a fő nézeteket és listákat legfeljebb 2-3 másodpercen belül jelenítse meg átlagos Android készüléken. | Kötelező |
+| NFK-12 | A címke-, kategória-, dátum- és sugár alapú keresés legfeljebb 2-3 másodpercen belül adjon találati eredményt legfeljebb 500 fénykép esetén. | Kötelező |
 | NFK-13 | A térképi markerek betöltése ne akadályozza meg a felhasználói felület alapvető használatát. | Kötelező |
 | NFK-14 | A fénykép-előnézetek megjelenítése bélyegképek használatával történjen, hogy a nagy képfájlok ne okozzanak szükségtelen memóriahasználatot. | Magas prioritású |
-
-A számértékekkel csak akkor maradj, ha a tanárod szereti a mérhető követelményeket; általában ez kifejezetten jó. Ha túl erősnek érzed az „500 fénykép, 2 másodperc” vállalást, írd „100 fénykép, 3 másodperc” formában. Egyedi félévi projektnél a 100–500 rekordos demóadatmennyiség reális.
 
 ## Adatkezelés és adatvédelem
 
@@ -44,8 +42,6 @@ A számértékekkel csak akkor maradj, ha a tanárod szereti a mérhető követe
 | NFK-19 | Az alkalmazás a felhasználó kifejezett művelete nélkül ne módosítsa vagy törölje az eredeti fényképfájlt a készülék galériájából. | Kötelező |
 | NFK-20 | A GPS-koordináta nélküli fényképekhez a felhasználó manuálisan rendelhet helyet. | Kötelező |
 | NFK-21 | A metaadat-export, ha elkészül, csak felhasználói kezdeményezésre történhet. | Opcionális |
-
-A helyi, perzisztens SQLite-alapú tárolás megvalósítható Expo környezetben az `expo-sqlite` könyvtárral. [211][212]
 
 ## Megbízhatóság és hibakezelés
 
@@ -62,7 +58,7 @@ A helyi, perzisztens SQLite-alapú tárolás megvalósítható Expo környezetbe
 
 | Azonosító | Követelmény | Prioritás |
 |---|---|---|
-| NFK-28 | A forráskód TypeScript nyelven készüljön. | Kötelező |
+| NFK-28 | A forráskód JavaScript nyelven készüljön. | Kötelező |
 | NFK-29 | A projekt React Native és Expo környezetben készüljön. | Kötelező |
 | NFK-30 | A projekt Git verziókövetést használjon, és GitHub repositoryban legyen tárolva. | Kötelező |
 | NFK-31 | A fejlesztési feladatok GitHub Issues segítségével legyenek nyomon követhetők. | Kötelező |
