@@ -1,1 +1,1 @@
-Welcome to the GeoPhoto wiki!
+Welcome to the MomentsMap wiki!
