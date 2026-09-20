@@ -1,6 +1,6 @@
 # Felületterv
 
-A GeoPhoto alkalmazás felületterve Penpot segítségével készült. A mockup az Androidos mobilalkalmazás fő funkcióinak tervezett felületeit mutatja be.
+A MomentsMap alkalmazás felületterve Penpot segítségével készült. A mockup az Androidos mobilalkalmazás fő funkcióinak tervezett felületeit mutatja be.
 
 Az alkalmazás célja, hogy a felhasználó geotagelt fényképeket készíthessen vagy tölthessen fel, azokat címkékkel és kategóriákkal rendszerezhesse, majd térképen, listában, valamint tematikus és térbeli szűrők segítségével böngészhesse.
 
