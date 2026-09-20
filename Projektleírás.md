@@ -1,6 +1,6 @@
-# GeoPhoto
+# MomentsMap
 
-A GeoPhoto egy Androidos mobilalkalmazás, amely geotagelt fényképek személyes gyűjtését, rendszerezését és térbeli böngészését támogatja. A felhasználó új fényképet készíthet az eszköz kamerájával, vagy meglévő képet választhat a galériából. A kiválasztott képekhez az alkalmazás kiolvassa a rendelkezésre álló EXIF-metaadatokat, például a készítés idejét és a GPS-koordinátákat.
+A MomentsMap egy Androidos mobilalkalmazás, amely geotagelt fényképek személyes gyűjtését, rendszerezését és térbeli böngészését támogatja. A felhasználó új fényképet készíthet az eszköz kamerájával, vagy meglévő képet választhat a galériából. A kiválasztott képekhez az alkalmazás kiolvassa a rendelkezésre álló EXIF-metaadatokat, például a készítés idejét és a GPS-koordinátákat.
 
 A felhasználó a fényképekhez címet, leírást, kategóriát és több címkét rendelhet. GPS-helyadat hiányában a fénykép helye manuálisan is megadható vagy módosítható. A fényképekhez tartozó adatok helyi adatbázisban tárolódnak, így az alkalmazás internetkapcsolat nélkül is képes kezelni a korábban felvitt fotókat és azok metaadatait.
 
@@ -10,7 +10,7 @@ A koordinátával rendelkező fényképek térképen jelennek meg. A sok, egymá
 
 A telefonokon tárolt fényképek jellemzően időrendben vagy a készülék által létrehozott albumokban jelennek meg. Ez megnehezíti azt, hogy a felhasználó földrajzi hely, témakör vagy egy konkrét terület alapján találjon meg korábbi fényképeket.
 
-A GeoPhoto célja, hogy a fényképekhez kapcsolódó földrajzi koordinátákat, időbeli adatokat és címkéket egységesen kezelje, majd ezek alapján kereshetővé és térképen vizualizálhatóvá tegye a személyes fotógyűjteményt.
+A MomentsMap célja, hogy a fényképekhez kapcsolódó földrajzi koordinátákat, időbeli adatokat és címkéket egységesen kezelje, majd ezek alapján kereshetővé és térképen vizualizálhatóvá tegye a személyes fotógyűjteményt.
 
 ## Cél
 
