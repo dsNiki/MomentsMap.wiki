@@ -1,8 +1,6 @@
 # Felületterv
 
-A MomentsMap alkalmazás felületterve Penpot segítségével készült. ([penpot projekt](https://design.penpot.app/#/view?file-id=d8ac01df-6646-81d2-8008-a9931d4e3c5f&page-id=d8ac01df-6646-81d2-8008-a9931d4e3c60&section=interactions&index=0&share-id=af51299e-1414-4980-9e03-3eedef2ebd17)) A mockup az Androidos mobilalkalmazás fő funkcióinak tervezett felületeit mutatja be.
-
-Az alkalmazás célja, hogy a felhasználó geotagelt fényképeket készíthessen vagy tölthessen fel, azokat címkékkel és kategóriákkal rendszerezhesse, majd térképen, listában, valamint tematikus és térbeli szűrők segítségével böngészhesse.
+A MomentsMap alkalmazás felületterve Penpot segítségével készült. ([penpot projekt](https://design.penpot.app/#/view?file-id=d8ac01df-6646-81d2-8008-a9931d4e3c5f&page-id=d8ac01df-6646-81d2-8008-a9931d4e3c60&section=interactions&index=0&share-id=af51299e-1414-4980-9e03-3eedef2ebd17))
 
 A felületterv elsődleges nézetei:
 - Listás fotóböngésző
@@ -15,7 +13,7 @@ A felületterv elsődleges nézetei:
 
 A listás nézet a térképen megjelenített vagy a keresési feltételek alapján megtalált fényképeket rácsos elrendezésben jeleníti meg. A felhasználó a felső keresőmezőben szöveges keresést indíthat, illetve a **Map** és **List** vezérlőkkel válthat a térképes és a listás megjelenítés között.
 
-Az alsó **Filters** gomb segítségével a felhasználó címke, kategória, időintervallum és térbeli feltételek alapján szűkítheti a találatokat. A jobb alsó kameraikon új fénykép hozzáadását indítja.
+Az alsó **Filters** gomb segítségével címke, kategória, időintervallum és térbeli feltételek alapján szűkíthetjük a találatokat. A jobb alsó kameraikon új fénykép hozzáadását indítja.
 
 A képernyő az alábbi funkcionális igényeket támogatja:
 - Fényképek listás megjelenítése
@@ -28,7 +26,7 @@ A képernyő az alábbi funkcionális igényeket támogatja:
 
 ## Térképes nézet és klaszterezés
 
-A térképes nézet a GPS-koordinátával rendelkező fényképeket földrajzi pontokként jeleníti meg. Egyedi fényképek esetén külön marker látható, míg az egymáshoz közel található fényképek klasztermarkerbe rendeződnek.
+A térképes nézet a GPS-koordinátával rendelkező fényképeket földrajzi pontokként jeleníti meg. Önálló fényképek esetén külön marker látható, míg az egymáshoz közel található fényképek klasztermarkerbe rendeződnek.
 
 A klasztermarker száma jelzi a hozzá tartozó fényképek mennyiségét. Nagyításkor a klaszterek kisebb csoportokra vagy egyedi fényképmarkerekre bonthatók. Ez megakadályozza, hogy sok, egymáshoz közeli fotó esetén a térkép zsúfolttá váljon.
 
@@ -41,9 +39,9 @@ A térképes felület a következő térinformatikai funkciókhoz kapcsolódik:
 
 <img width="390" height="717" alt="MapPage" src="https://github.com/user-attachments/assets/31c5d47e-85d4-41a6-9fd4-be287f511deb" />
 
-## Szűrőpanel
+## Szűrő
 
-A szűrőpanel teszi lehetővé a fényképek tematikus, időbeli és térbeli keresését. A felhasználó több szűrőfeltételt is egyszerre beállíthat; az alkalmazás csak azoknak a fényképeknek a találatait jeleníti meg, amelyek minden aktív feltételnek megfelelnek.
+A szűrő teszi lehetővé a fényképek tematikus, időbeli és térbeli keresését. A felhasználó több szűrőfeltételt is beállíthat egyszerre. Az alkalmazás csak azoknak a képeknek a találatait jeleníti meg, amelyek minden jelölt feltételnek megfelelnek.
 
 A tervezett szűrési lehetőségek:
 - **Címkék:** például `ride`, `school`, `vacation` vagy `food`
@@ -53,7 +51,7 @@ A tervezett szűrési lehetőségek:
 
 A sugár alapú keresésnél a rendszer a fényképek koordinátáit összeveti a kiválasztott középponttal. Csak azok a képek jelennek meg találatként, amelyek a beállított körön belül helyezkednek el.
 
-A **Reset** gomb minden aktív szűrőt töröl, a **Hide** gomb pedig bezárja a szűrőpanelt anélkül, hogy megváltoztatná a korábban beállított szűrőfeltételeket.
+A **Reset** gomb minden aktív szűrőt töröl, a **Hide** gomb pedig bezárja a szűrőt anélkül, hogy megváltoztatná a korábban beállított szűrőfeltételeket.
 
 <img width="380" height="700" alt="NewFiltersPage" src="https://github.com/user-attachments/assets/8b1dfb43-3adf-4608-b559-3b4b54005aa3" />
 
@@ -64,7 +62,7 @@ Az új fénykép hozzáadása egy modális ablakból indítható. A felhasznál�
 - **Camera:** új fényképet készít az eszköz kamerájával
 - **Gallery:** kiválaszt egy korábban elkészített képet a készülék galériájából
 
-A kép kiválasztása vagy elkészítése után az alkalmazás feldolgozza az elérhető EXIF-metaadatokat. A feldolgozás célja elsősorban a fénykép készítési idejének, GPS-koordinátáinak és – amennyiben rendelkezésre áll – készítési irányának kiolvasása.
+A kép kiválasztása vagy elkészítése után az alkalmazás feldolgozza az elérhető EXIF-metaadatokat. A feldolgozás célja elsősorban a fénykép készítési idejének, GPS-koordinátáinak és készítési irányának kiolvasása.
 
 Ha a fénykép nem tartalmaz helyadatot, a felhasználó később manuálisan is kijelölheti a készítés helyét a térképen.
 
@@ -103,6 +101,6 @@ A képernyőn található műveletek:
 
 ## Tervezett felhasználói folyamat
 
-A felhasználó a térképes vagy listás főnézetből új fényképet ad hozzá. A kiválasztott vagy elkészített képet az alkalmazás feldolgozza, kiolvassa a rendelkezésre álló EXIF-metaadatokat, majd lehetővé teszi a címkék, kategória, leírás és – szükség esetén – manuális helyadat megadását.
+A felhasználó a térképes vagy listás főnézetből új fényképet ad hozzá. A kiválasztott vagy elkészített képet az alkalmazás feldolgozza, kiolvassa a rendelkezésre álló EXIF-metaadatokat, ezután lehetővé teszi a címkék, kategória, leírás és manuális helyadat megadását.
 
-Mentés után a fénykép a helyi adatbázisban tárolódik. Amennyiben rendelkezik koordinátákkal, megjelenik a térképes nézetben is. A felhasználó később címke, kategória, időintervallum és sugár alapú térbeli feltétel alapján kereshet a fényképek között, az eredményeket pedig térképen vagy listában tekintheti meg.
+Mentés után a fénykép a helyi adatbázisban tárolódik. Amennyiben rendelkezik koordinátákkal, megjelenik a térképes nézetben is. A felhasználó később címke, kategória, időintervallum és sugár alapú illetve egyéni poligon térbeli feltétel alapján kereshet a fényképek között, az eredményeket pedig térképen vagy listában tekintheti meg.
