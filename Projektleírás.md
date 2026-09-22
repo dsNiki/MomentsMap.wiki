@@ -1,24 +1,24 @@
 # MomentsMap
 
-A MomentsMap egy Androidos mobilalkalmazás, amely geotagelt fényképek személyes gyűjtését, rendszerezését és térbeli böngészését támogatja. A felhasználó új fényképet készíthet az eszköz kamerájával, vagy meglévő képet választhat a galériából. A kiválasztott képekhez az alkalmazás kiolvassa a rendelkezésre álló EXIF-metaadatokat, például a készítés idejét és a GPS-koordinátákat.
+A MomentsMap egy Androidos mobilalkalmazás, amely geotagelt fényképek személyes gyűjtését, rendszerezését és térbeli böngészését támogatja. A felhasználó új fényképet készíthet az eszköz kamerájával, vagy meglévő képet választhat a galériából. A hozzáadott képekből az alkalmazás kiolvassa a rendelkezésre álló EXIF-metaadatokat, például a készítés idejét.
 
-A felhasználó a fényképekhez címet, leírást, kategóriát és több címkét rendelhet. GPS-helyadat hiányában a fénykép helye manuálisan is megadható vagy módosítható. A fényképekhez tartozó adatok helyi adatbázisban tárolódnak, így az alkalmazás internetkapcsolat nélkül is képes kezelni a korábban felvitt fotókat és azok metaadatait.
+A felhasználó a fényképekhez hozáadhat címet, leírást, tageket és kategóriát. GPS koordináta hiányában a fénykép helye manuálisan is megadható vagy módosítható. A fényképekhez tartozó adatok helyi adatbázisban tárolódnak, így az alkalmazás internetkapcsolat nélkül is képes kezelni a korábban felvitt fotókat és azok metaadatait.
 
 A koordinátával rendelkező fényképek térképen jelennek meg. A sok, egymáshoz közel található fénykép áttekinthető kezelését klaszterezett markermegjelenítés segíti. A felhasználó a fényképek között listás és térképes nézetben is böngészhet.
 
 ## Problémafelvetés
 
-A telefonokon tárolt fényképek jellemzően időrendben vagy a készülék által létrehozott albumokban jelennek meg. Ez megnehezíti azt, hogy a felhasználó földrajzi hely, témakör vagy egy konkrét terület alapján találjon meg korábbi fényképeket.
+A telefonokon tárolt fényképek jellemzően időrendben vagy a készülék által létrehozott albumokban jelennek meg. Ez néha megnehezíti a felhasználó számára, hogy bizonyos képeket megtaláljon visszamenőleg, a készített képek idővel könyen "elveszhetnek" a sok többi között.
 
-A MomentsMap célja, hogy a fényképekhez kapcsolódó földrajzi koordinátákat, időbeli adatokat és címkéket egységesen kezelje, majd ezek alapján kereshetővé és térképen vizualizálhatóvá tegye a személyes fotógyűjteményt.
+A MomentsMap célja, hogy a fényképekhez kapcsolódó földrajzi koordinátákat, időbeli adatokat és címkéket egységesen kezelje, majd ezek alapján kereshetővé és térképen vizualizálhatóvá tegye a gyűjteményt, ezzel segítve a felhasználót.
 
 ## Cél
 
-A projekt célja egy olyan mobilalkalmazás megvalósítása, amely a fényképekhez kapcsolódó térbeli és tematikus metaadatokat helyileg tárolja, valamint lehetővé teszi azok térképes megjelenítését és összetett keresését.
+A projekt célja egy olyan mobilalkalmazás megvalósítása, amely a fényképekhez kapcsolódó térbeli és időbeli metaadatokat helyileg tárolja, valamint lehetővé teszi azok térképes megjelenítését és keresését.
 
 ## Célfelhasználó
 
-Az alkalmazás elsődleges célfelhasználója olyan mobiltelefon-használó, aki saját fényképeit nemcsak időrendben, hanem hely, téma és idő alapján is szeretné rendszerezni és visszakeresni.
+Az alkalmazás elsődleges célfelhasználója olyan android rendszerrel rendelkező mobil felhasználó, aki saját fényképeit nemcsak időrendben, hanem hely és téma szerint is szeretné rendszerezni és visszakeresni.
 
 A projekt demonstrációjához a saját, GPS-adatokat tartalmazó vagy manuálisan geotagelt tesztfotók használhatók.
 
