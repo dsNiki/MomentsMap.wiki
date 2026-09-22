@@ -22,7 +22,9 @@ A képernyő az alábbi funkcionális igényeket támogatja:
 - Szűrők elérése
 - Új fénykép hozzáadása
 
-<img width="387" height="706" alt="Images_List_Page" src="https://github.com/user-attachments/assets/ce157043-fdf2-4fae-bac0-9fa18b1c6651" />
+<p align="center">
+  <img width="280" alt="Images_List_Page" src="https://github.com/user-attachments/assets/ce157043-fdf2-4fae-bac0-9fa18b1c6651" />
+</p>
 
 ## Térképes nézet és klaszterezés
 
@@ -37,7 +39,9 @@ A térképes felület a következő térinformatikai funkciókhoz kapcsolódik:
 - Szűrt találatok térképi megjelenítése
 - Térképi navigáció és nagyítás
 
-<img width="390" height="717" alt="MapPage" src="https://github.com/user-attachments/assets/31c5d47e-85d4-41a6-9fd4-be287f511deb" />
+<p align="center">
+  <img width="280" alt="MapPage" src="https://github.com/user-attachments/assets/31c5d47e-85d4-41a6-9fd4-be287f511deb" />
+</p>
 
 ## Szűrő
 
@@ -53,7 +57,9 @@ A sugár alapú keresésnél a rendszer a fényképek koordinátáit összeveti 
 
 A **Reset** gomb minden aktív szűrőt töröl, a **Hide** gomb pedig bezárja a szűrőt anélkül, hogy megváltoztatná a korábban beállított szűrőfeltételeket.
 
-<img width="380" height="700" alt="NewFiltersPage" src="https://github.com/user-attachments/assets/8b1dfb43-3adf-4608-b559-3b4b54005aa3" />
+<p align="center">
+  <img width="280" alt="NewFiltersPage" src="https://github.com/user-attachments/assets/8b1dfb43-3adf-4608-b559-3b4b54005aa3" />
+</p>
 
 ## Új fénykép hozzáadása
 
@@ -66,7 +72,9 @@ A kép kiválasztása vagy elkészítése után az alkalmazás feldolgozza az el
 
 Ha a fénykép nem tartalmaz helyadatot, a felhasználó később manuálisan is kijelölheti a készítés helyét a térképen.
 
-<img width="387" height="702" alt="new_photo" src="https://github.com/user-attachments/assets/5c85e234-c156-4da5-94b4-f0493f39dd6c" />
+<p align="center">
+  <img width="280" alt="new_photo" src="https://github.com/user-attachments/assets/5c85e234-c156-4da5-94b4-f0493f39dd6c" />
+</p>
 
 ## Fénykép adatainak hozzáadása és szerkesztése
 
@@ -74,7 +82,9 @@ A fénykép kiválasztása vagy elkészítése után az alkalmazás egy szerkesz
 
 A felület célja, hogy a fényképből kereshető, térképen megjeleníthető fotóobjektum jöjjön létre. A mentés után a fénykép URI-ja és az összes kapcsolódó metaadata a helyi adatbázisban tárolódik.
 
-<img width="382" height="702" alt="AddPhotoPage" src="https://github.com/user-attachments/assets/f786da38-2cc6-42ab-ad44-ac5f63d30cc0" />
+<p align="center">
+  <img width="280" alt="AddPhotoPage" src="https://github.com/user-attachments/assets/f786da38-2cc6-42ab-ad44-ac5f63d30cc0" />
+</p>
 
 ## Fénykép részletes adatlapja
 
@@ -96,7 +106,9 @@ A képernyőn található műveletek:
 - **Delete:** törli a fénykép alkalmazásban tárolt rekordját, a törlés előtt megerősítést kérve
 - **Add tag:** új címke hozzárendelése a fényképhez
 
-<img width="382" height="707" alt="Photo_Details_Page" src="https://github.com/user-attachments/assets/eba9fbb5-060e-4dd7-b4fa-7c3da9b34188" />
+<p align="center">
+  <img width="280" alt="Photo_Details_Page" src="https://github.com/user-attachments/assets/eba9fbb5-060e-4dd7-b4fa-7c3da9b34188" />
+</p>
 
 
 ## Tervezett felhasználói folyamat
