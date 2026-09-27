@@ -3,7 +3,6 @@
 ## Programozási nyelv
 
 JavaScript (ES2022+) (Az alkalmazás teljes forráskódja JavaScript nyelven készül.)
----
 
 ## Fejlesztői környezet és platform
 
